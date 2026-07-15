@@ -1,0 +1,178 @@
+This is an excellent Bachelor's degree topic because it combines Artificial Intelligence, Machine Learning, Data Analytics, and Web Development. However, your examiners will expect you to explain not only what the system does but also how it works from beginning to end.
+Project Topic
+Design and Implementation of an AI-Based Student Performance Prediction and Academic Recommendation System Using Machine Learning Techniques
+1. Problem Statement
+Many schools only discover that students are failing after the final examination. There is no intelligent system that predicts students' academic performance early enough for lecturers and administrators to intervene.
+The proposed system aims to use Artificial Intelligence and Machine Learning to predict student performance before the end of the semester and recommend personalized interventions.
+2. Project Objectives
+Main Objective
+To develop an intelligent web application that predicts student academic performance using Machine Learning and provides recommendations to improve learning outcomes.
+Specific Objectives
+Collect students' academic records.
+Analyze student performance.
+Train a Machine Learning model.
+Predict whether a student will Pass, Fail, or be At Risk.
+Recommend appropriate interventions.
+Generate reports for lecturers and administrators.
+3. Stakeholders
+Administrator
+Lecturer
+Student
+AI Prediction Engine
+4. Functional Modules
+Administrator
+Responsibilities include:
+Register schools
+Register departments
+Register courses
+Register lecturers
+Register students
+Manage academic sessions
+View reports
+Manage AI model
+Lecturer
+The lecturer can:
+Login
+Upload attendance
+Upload assignment scores
+Upload CAT scores
+Upload examination marks
+View AI predictions
+View students needing attention
+Print reports
+Student
+The student can:
+Login
+View grades
+View attendance
+View AI prediction
+View recommendations
+Download academic report
+AI Prediction Engine
+The AI automatically:
+Collects student data
+Cleans the data
+Processes the data
+Runs the Machine Learning model
+Predicts performance
+Generates recommendations
+5. Project Workflow
+Administrator │ ▼ Register Students & Lecturers │ ▼ Lecturer uploads Marks │ ▼ Attendance Assignments CAT Exam Participation │ ▼ Database │ ▼ AI Data Processing │ ▼ Machine Learning Model │ ▼ Prediction │ ┌────┼─────────────┐ │ │ │ Pass At Risk Fail │ │ │ ▼ ▼ ▼ Recommendations Generated │ ▼ Dashboard 
+6. System Flow
+Step 1
+Administrator registers:
+Departments
+Courses
+Lecturers
+Students
+↓
+Step 2
+Lecturers upload
+Attendance
+Assignments
+Continuous Assessment
+Midterm
+Final Exam
+↓
+Step 3
+The AI retrieves
+Attendance
+Scores
+Previous GPA
+Assignment completion
+Participation
+↓
+Step 4
+Machine Learning analyzes all variables.
+↓
+Step 5
+The AI predicts
+Example
+Student A
+Attendance: 95%
+Assignments: 88%
+CAT: 80%
+Exam: Pending
+Prediction
+96% probability of passing
+
+Student B
+Attendance: 40%
+Assignments: 20%
+CAT: 25%
+Prediction
+
+91% probability of failing
+7. AI Recommendation Engine
+Instead of just sayin
+g
+You will fai
+l
+the system recommends solutions.
+Example
+Prediction
+High Risk
+Recommendations
+Attend tutorial classes
+Meet your lecturer
+Improve attendance
+Complete missing assignments
+Study at least 3 hours daily
+Prediction
+Excellent Student
+Recommendations
+Maintain current study habits
+Join advanced learning groups
+Mentor weaker students
+8. Machine Learning Process
+Student Records │ ▼ Data Cleaning │ ▼ Feature Selection │ ▼ Model Training (Random Forest) │ ▼ Testing │ ▼ Prediction 
+9. Inputs
+The AI will use data like:
+FeatureExampleAttendance90%Assignment Score80CAT Score75Quiz Score60Previous GPA3.4Practical Score70ParticipationHighStudy Hours4 hrs/day 
+10. Outputs
+The system produces:
+Predict
+ion
+P
+ass
+Confi
+denc
+e
+94%
+Ris
+k Le
+vel
+Low
+Recommendations
+Keep attending lectures.
+Continue submitting assignments on time.
+[6/28/2026 5:02 AM] Tracy Dione: Maintain your study schedule.
+11. Technologies
+Frontend
+Next.js
+React
+Tailwind CSS
+Backend
+Python (FastAPI or Django)
+Machine Learning
+Scikit-learn
+Pandas
+NumPy
+Joblib
+Database
+PostgreSQL
+Authentication
+JWT
+Deployment
+Docker
+Render, Railway, or AWS
+12. Machine Learning Model
+For a Bachelor's project, Random Forest Classifier is highly recommended because it offers strong predictive performance, handles different types of educational data well, and is easier to explain during your defense than deep learning models. You can also compare it with Logistic Regression or Decision Trees to justify why Random Forest performs better.
+Why This Project Will Impress Your Defense Panel
+This project goes beyond a simple CRUD application. It demonstrates:
+Artificial Intelligence through predictive analytics.
+Machine Learning by training and evaluating a predictive model.
+Data Science with preprocessing, feature engineering, and analysis.
+Software Engineering by building a complete web application with multiple user roles.
+Decision Support by providing actionable recommendations instead of just displaying grades.
+This makes it a practical solution for schools and universities that want to identify academically at-risk students early and improve student success through data-driven interventions.
